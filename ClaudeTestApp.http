@@ -1,0 +1,11 @@
+@ClaudeTestApp_HostAddress = http://localhost:5031
+
+GET {{ClaudeTestApp_HostAddress}}/api/products
+Accept: application/json
+
+###
+
+GET {{ClaudeTestApp_HostAddress}}/api/products/1
+Accept: application/json
+
+###
